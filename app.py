@@ -161,3 +161,14 @@ with attrition_tab:
     attrition_chart.update_xaxes(ticksuffix="%", rangemode="tozero")
     st.plotly_chart(attrition_chart, key="role_attrition")
     st.caption("Attrition rates by job role and overtime status. Employees who work overtime have higher attrition rates across all job roles.")
+
+
+# Dashboard footer
+st.divider()
+st.caption(
+    "**Data source:** [IBM HR Analytics Employee Attrition & Performance]"
+    "(https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)"
+    f" · {len(df):,} fictional employee records"
+    " | **Group No. 5** · INFO-6151 Data Visualization for ML · Fall 2026"
+    " | **Group Members:** Krishna Bhatt, Gopikasri Baswarajula, Diren Anoop Khatri"
+)
